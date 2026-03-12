@@ -18,9 +18,9 @@ public class Main  {
         //}
 
         Dipendente[] dipendenti = {
-                new DipendenteFullTime("MAT578", 2506.31, Dipendente.Dipartimento.PRODUZIONE),
-                new DipendentePartTime("MAT498", 80,25.5, Dipendente.Dipartimento.VENDITE),
-                new Dirigente("MAT001", 5000, .75, Dipendente.Dipartimento.AMMINISTRAZIONE)
+                new DipendenteFullTime("MAT578", 2506.31, Dipartimento.PRODUZIONE),
+                new DipendentePartTime("MAT498", 80,25.5, Dipartimento.VENDITE),
+                new Dirigente("MAT001", 5000, .75, Dipartimento.AMMINISTRAZIONE)
         };
 
         double total = 0;
@@ -33,7 +33,7 @@ public class Main  {
         System.out.println("Total Salary: " + total);
 
         Checkable[] tutti = {
-                new DipendenteFullTime("MAT001", 2500.00, Dipendente.Dipartimento.PRODUZIONE),
+                new DipendenteFullTime("MAT001", 2500.00, Dipartimento.PRODUZIONE),
                 new Volontario("Mario", 25, true)
         };
 

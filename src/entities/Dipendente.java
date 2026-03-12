@@ -15,13 +15,10 @@
 
 
 package entities;
+import entities.Dipartimento;
 
 public abstract class Dipendente implements Checkable {
-    public enum Dipartimento {
-        PRODUZIONE,
-        AMMINISTRAZIONE,
-        VENDITE
-    }
+
 
     private String matricola;
     private double stipendio;
